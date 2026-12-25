@@ -14,7 +14,7 @@ sudo pacman -S --needed openvpn polkit iputils wmctrl pyside6 python-psutil pyth
 bash install.sh
 ```
 
-老用户如未自动迁移，请选择旧程序目录下的 `windows-player/settings.json`。新用户向管理员单独领取队伍配置，通过「网络设置 → 导入队伍配置」导入。不要公开上传队伍配置、证书或密钥。
+老用户如未自动迁移，请选择旧程序目录下的 `windows-player/settings.json`。双方使用 1.0.2 或更高版本时，新用户只需导入队员私发的 .rmjoin。旧接入文件仍需单独导入队伍配置。不要公开上传队伍配置、证书或密钥。
 
 启动时会检查新版。可以稍后提醒、跳过此版本，或在「网络设置 → 关于与更新」手动检查。断开比赛连接再安装更新。回退入口在同一页面，有上一版时显示。
 
